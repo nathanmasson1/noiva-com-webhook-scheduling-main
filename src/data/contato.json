@@ -1,0 +1,80 @@
+{
+  "seo": {
+    "title": "Contato",
+    "description": "Entre em contato com a Casa Moda Noivas para sugestoes de pauta, parcerias ou duvidas sobre conteudo bridal.",
+    "image": "/images/bridal-hero.png"
+  },
+  "hero": {
+    "label": "Contato",
+    "title": "Fale",
+    "titleAccent": "conosco",
+    "subtitle": "Tem uma pauta, referencia, duvida ou proposta de parceria alinhada ao universo de noivas? Vamos conversar."
+  },
+  "methods": [
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z\"/><polyline points=\"22,6 12,13 2,6\"/></svg>",
+      "title": "E-mail",
+      "detail": "contato@casamodanoivas.com.br",
+      "description": "Respondemos assim que possivel."
+    },
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"2\" width=\"20\" height=\"20\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"17.5\" cy=\"6.5\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+      "title": "Instagram",
+      "detail": "@casamodanoivas",
+      "description": "Referencias, bastidores e ideias para salvar."
+    }
+  ],
+  "form": {
+    "title": "Envie uma mensagem",
+    "subtitle": "Preencha o formulario abaixo e retornaremos o mais breve possivel.",
+    "nameLabel": "Nome",
+    "namePlaceholder": "Seu nome",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "seu@email.com",
+    "subjectLabel": "Assunto",
+    "subjectPlaceholder": "Selecione um assunto",
+    "subjects": [
+      {
+        "value": "sugestao",
+        "label": "Sugestao de pauta"
+      },
+      {
+        "value": "duvida",
+        "label": "Duvida sobre casamento"
+      },
+      {
+        "value": "parceria",
+        "label": "Proposta de parceria"
+      },
+      {
+        "value": "outro",
+        "label": "Outro"
+      }
+    ],
+    "messageLabel": "Mensagem",
+    "messagePlaceholder": "Sua mensagem...",
+    "submitText": "Enviar mensagem",
+    "successText": "Mensagem enviada!"
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "q": "Vocês indicam fornecedores?",
+        "a": "O blog traz referencias e criterios de escolha, mas qualquer contratacao deve ser confirmada diretamente com o profissional ou empresa."
+      },
+      {
+        "q": "Posso sugerir um tema?",
+        "a": "Sim. Sugestoes sobre vestidos, beleza, decoracao, checklist e fornecedores sao muito bem-vindas."
+      },
+      {
+        "q": "Falam sobre tendencias de vestidos?",
+        "a": "Sim. A proposta e traduzir tendencias bridal de forma pratica para diferentes estilos de noiva."
+      },
+      {
+        "q": "Fazem parcerias com marcas?",
+        "a": "Sim, desde que a parceria respeite a independencia editorial e tenha afinidade com o universo de casamentos."
+      }
+    ]
+  }
+}

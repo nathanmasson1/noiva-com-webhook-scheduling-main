@@ -1,0 +1,106 @@
+{
+  "hero": {
+    "badge": "Moda, beleza e casamento com elegancia",
+    "title": "Inspiração para noivas que querem casar com estilo",
+    "subtitle": "Guias sobre vestidos, beleza, decoração, cerimonial, fornecedores e detalhes que deixam o casamento mais bonito, autoral e bem planejado.",
+    "ctaPrimary": {
+      "text": "Ver guias",
+      "href": "/blog"
+    },
+    "ctaSecondary": {
+      "text": "Conhecer o projeto",
+      "href": "/sobre"
+    },
+    "image": "/images/bridal-hero.png",
+    "stats": [
+      {
+        "number": "2026",
+        "label": "tendencias"
+      },
+      {
+        "number": "40+",
+        "label": "guias de casamento"
+      },
+      {
+        "number": "100%",
+        "label": "curadoria"
+      }
+    ]
+  },
+  "socialProof": {
+    "stats": [
+      {
+        "number": "9",
+        "suffix": "+",
+        "label": "estilos de noiva",
+        "detail": "do romantico ao minimalista"
+      },
+      {
+        "number": "50",
+        "suffix": "+",
+        "label": "guias planejados",
+        "detail": "conteudo simples de consultar"
+      },
+      {
+        "number": "5",
+        "suffix": "",
+        "label": "pilares editoriais",
+        "detail": "moda, beleza, decor, festa e planejamento"
+      },
+      {
+        "number": "24h",
+        "suffix": "",
+        "label": "ideias salvas",
+        "detail": "para revisar quando quiser"
+      }
+    ],
+    "brands": [
+      "Vestidos",
+      "Beleza",
+      "Decoracao",
+      "Cerimonial",
+      "Lua de mel",
+      "Fornecedores"
+    ]
+  },
+  "postsGrid": {
+    "label": "Guias",
+    "title": "Leituras para planejar melhor",
+    "subtitle": "Conteudos pensados para inspirar escolhas bonitas, organizar prioridades e transformar referências em decisões praticas.",
+    "limit": 6,
+    "ctaText": "Ver todos os guias",
+    "ctaHref": "/blog"
+  },
+  "about": {
+    "label": "Sobre a Casa Moda Noivas",
+    "title": "Curadoria clara para",
+    "titleAccent": "um casamento com identidade",
+    "text1": "A Casa Moda Noivas nasceu para reunir inspiração elegante e informação pratica para quem esta planejando o casamento.",
+    "text2": "Aqui, moda bridal, beleza, decoracao e planejamento aparecem de forma leve, organizada e realista, ajudando noivas a escolherem com mais segurança.",
+    "ctaPrimary": {
+      "text": "Nossa historia",
+      "href": "/sobre"
+    },
+    "ctaSecondary": {
+      "text": "Fale conosco",
+      "href": "/contato"
+    },
+    "features": [
+      {
+        "number": "01",
+        "title": "Vestidos e estilo",
+        "description": "Silhuetas, tecidos, acessorios e referencias para encontrar uma estética que combine com voce."
+      },
+      {
+        "number": "02",
+        "title": "Beleza da noiva",
+        "description": "Inspiração para cabelo, maquiagem, pele e detalhes do dia do casamento."
+      },
+      {
+        "number": "03",
+        "title": "Planejamento sem excesso",
+        "description": "Listas, ideias e prioridades para organizar a festa com elegancia e clareza."
+      }
+    ]
+  }
+}

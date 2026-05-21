@@ -1,0 +1,49 @@
+{
+  "name": "Casa Moda Noivas",
+  "description": "Inspiração, tendencias e guias elegantes para noivas planejarem o casamento com estilo.",
+  "url": "https://casamodanoivas.com.br",
+  "author": "Casa Moda Noivas",
+  "language": "pt-BR",
+  "logo": "/images/logo-principal.svg",
+  "footerLogo": "/images/logo-principal-claro.svg",
+  "favicon": "/favicon.svg",
+  "logoMark": "C",
+  "ctaText": "Ler guias",
+  "ctaHref": "/blog",
+  "theme": {
+    "primary": "#8f5d72",
+    "accent": "#a98f58",
+    "font": "outfit",
+    "dark": "#30272d"
+  },
+  "social": {
+    "instagram": "",
+    "twitter": "",
+    "facebook": "",
+    "pinterest": "",
+    "youtube": ""
+  },
+  "contact": {
+    "email": "contato@casamodanoivas.com.br",
+    "phone": "",
+    "address": "",
+    "name": ""
+  },
+  "legal": {
+    "terms_last_updated": "",
+    "privacy_last_updated": ""
+  },
+  "phone": "",
+  "address": "",
+  "ai": {
+    "openaiKey": ""
+  },
+  "footer": {
+    "copyright": "@2026",
+    "description": ""
+  },
+  "seo": {
+    "title": "Casa Moda Noivas",
+    "description": "Inspiração, tendencias e guias elegantes para noivas planejarem o casamento com estilo."
+  }
+}

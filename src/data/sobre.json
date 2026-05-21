@@ -1,0 +1,107 @@
+{
+  "seo": {
+    "title": "Sobre",
+    "description": "Conheca a Casa Moda Noivas, um blog sobre moda bridal, beleza, decoracao e planejamento de casamento.",
+    "image": "/images/bridal-hero.png"
+  },
+  "hero": {
+    "label": "Sobre nos",
+    "title": "Um espaco para inspirar",
+    "titleAccent": "casamentos com identidade",
+    "subtitle": "Criamos guias simples e organizados para ajudar noivas a transformar referencias em escolhas bonitas, praticas e coerentes."
+  },
+  "story": {
+    "label": "Nossa historia",
+    "title": "Inspiração clara para",
+    "titleAccent": "uma fase cheia de detalhes",
+    "paragraphs": [
+      "Planejar um casamento envolve sonho, orçamento, prazos, opinioes e muitas referencias salvas. A Casa Moda Noivas nasceu para deixar esse caminho mais leve e elegante.",
+      "Falamos sobre vestidos, beleza da noiva, decoracao, cerimonial, fornecedores e lua de mel com foco no que ajuda a decidir melhor.",
+      "Nosso compromisso e inspirar sem exagerar e organizar sem tirar a personalidade de cada casamento."
+    ],
+    "stats": [
+      {
+        "number": "2026",
+        "label": "tendencias"
+      },
+      {
+        "number": "40+",
+        "label": "temas essenciais"
+      },
+      {
+        "number": "5",
+        "label": "pilares editoriais"
+      },
+      {
+        "number": "100%",
+        "label": "curadoria"
+      }
+    ]
+  },
+  "values": {
+    "label": "Nossos valores",
+    "title": "O que nos guia",
+    "subtitle": "Cada conteudo nasce para simplificar decisoes e respeitar o estilo de cada noiva.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Estilo com proposito",
+        "text": "Referencias bonitas ganham contexto para ajudar a escolher o que faz sentido para cada casamento."
+      },
+      {
+        "number": "02",
+        "title": "Clareza sem excesso",
+        "text": "Preferimos listas uteis, linguagem direta e ideias que cabem no planejamento real."
+      },
+      {
+        "number": "03",
+        "title": "Curadoria responsavel",
+        "text": "Conteudo inspiracional nao substitui contrato, prova, visita tecnica ou alinhamento com fornecedores."
+      },
+      {
+        "number": "04",
+        "title": "Elegancia acessivel",
+        "text": "Ajudamos a pensar em prioridades, detalhes e escolhas que criam impacto sem perder controle."
+      }
+    ]
+  },
+  "timeline": {
+    "label": "Jornada",
+    "title": "Fases que acompanhamos",
+    "items": [
+      {
+        "year": "Inspiração",
+        "title": "Definir o estilo",
+        "text": "Moodboard, paleta, vestido, beleza e atmosfera desejada para o casamento."
+      },
+      {
+        "year": "Planejamento",
+        "title": "Organizar prioridades",
+        "text": "Cronograma, orçamento, fornecedores e checklist para a cerimonia e a festa."
+      },
+      {
+        "year": "Detalhes",
+        "title": "Refinar escolhas",
+        "text": "Acessorios, flores, papelaria, mesa posta, lembrancas e roteiro do dia."
+      },
+      {
+        "year": "Grande dia",
+        "title": "Viver o momento",
+        "text": "Beleza, making of, entrada, festa e pequenos cuidados para aproveitar melhor."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Vamos planejar esse sonho",
+    "titleAccent": "com mais clareza?",
+    "text": "Explore os guias e encontre ideias elegantes para o seu casamento.",
+    "ctaPrimary": {
+      "text": "Ver guias",
+      "href": "/blog"
+    },
+    "ctaSecondary": {
+      "text": "Fale conosco",
+      "href": "/contato"
+    }
+  }
+}

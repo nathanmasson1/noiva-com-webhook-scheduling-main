@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Vestidos de noiva",
+    "slug": "vestidos-de-noiva",
+    "description": "Modelos, tecidos, silhuetas e tendencias para encontrar o vestido ideal"
+  },
+  {
+    "name": "Beleza da noiva",
+    "slug": "beleza-da-noiva",
+    "description": "Cabelo, maquiagem, pele, unhas e preparacao para o grande dia"
+  },
+  {
+    "name": "Decoracao",
+    "slug": "decoracao",
+    "description": "Paletas, flores, mesas, iluminacao e ideias para a cerimonia e a festa"
+  },
+  {
+    "name": "Planejamento",
+    "slug": "planejamento",
+    "description": "Cronogramas, checklists, orçamento e organizacao do casamento"
+  },
+  {
+    "name": "Fornecedores",
+    "slug": "fornecedores",
+    "description": "Dicas para escolher fotografia, buffet, cerimonial e outros parceiros"
+  },
+  {
+    "name": "Lua de mel",
+    "slug": "lua-de-mel",
+    "description": "Destinos, malas, roteiros e experiencias para depois do sim"
+  }
+]
